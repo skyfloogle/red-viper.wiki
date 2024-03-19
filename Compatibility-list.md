@@ -5,7 +5,7 @@ I intend to make a new release pretty soon, so I don't feel like putting togethe
 ### Licensed games
 | Game | Notes |
 | --- | --- |
-| 3D Tetris | Reportedly crashes after a while when autopause is on |
+| 3D Tetris | Wireframe may cover UI, reportedly crashes after a while when autopause is on |
 | Galactic Pinball | Samples are slow |
 | Golf | [#8](../issues/8), [#27](../issues/27) |
 | Innsmouth no Yakata | Perfect |
@@ -14,7 +14,7 @@ I intend to make a new release pretty soon, so I don't feel like putting togethe
 | Mario's Tennis | Perfect |
 | Nester's Funky Bowling | Samples are slow |
 | Panic Bomber | Perfect |
-| Red Alarm | Perfect |
+| Red Alarm | Wireframe may cover UI |
 | SD Gundam Dimension War | Perfect |
 | Space Invaders Virtual Collection | Intro FMV is slow on O3DS, perfect on N3DS |
 | Space Squash | Perfect |
