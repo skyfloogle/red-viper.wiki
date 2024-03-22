@@ -22,7 +22,7 @@ I intend to make a new release pretty soon, so I don't feel like putting togethe
 | V-Tetris | Perfect |
 | Vertical Force | Perfect |
 | Virtual Bowling | Samples are slow |
-| Virtual Boy Wario Land | TODO: check that sound effect PRR mentioned |
+| Virtual Boy Wario Land | Perfect |
 | Virtual Fishing | Perfect |
 | Virtual Lab | [#35](../issues/35) |
 | Virtual League Baseball | Perfect |
