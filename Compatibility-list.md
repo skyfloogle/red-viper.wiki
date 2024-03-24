@@ -1,7 +1,4 @@
 ## Release version
-I intend to make a new release pretty soon, so I don't feel like putting together a whole compatibility list just yet.
-
-## Nightly version
 ### Licensed games
 | Game | Notes |
 | --- | --- |
@@ -34,3 +31,6 @@ Note that this list is very incomplete.
 | --- | --- |
 | Hyper Fighting | Perfect |
 | Elevated Speed | Frameskips a lot |
+
+## Nightly version
+This section will be populated when compatibility improvements are added.
