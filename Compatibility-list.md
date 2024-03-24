@@ -12,7 +12,7 @@ I intend to make a new release pretty soon, so I don't feel like putting togethe
 | Jack Bros. | Stage transition may be too fast |
 | Mario Clash | Frameskips during part of intro cutscene |
 | Mario's Tennis | Perfect |
-| Nester's Funky Bowling | Samples are slow |
+| Nester's Funky Bowling | Samples sometimes slow on O3DS |
 | Panic Bomber | Perfect |
 | Red Alarm | Wireframe may cover UI |
 | SD Gundam Dimension War | Perfect |
