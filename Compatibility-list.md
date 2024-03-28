@@ -2,7 +2,7 @@
 ### Licensed games
 | Game | Notes |
 | --- | --- |
-| 3D Tetris | Wireframe may cover UI, reportedly crashes after a while when autopause is on |
+| 3D Tetris | Wireframe may cover UI |
 | Galactic Pinball | Samples are slow |
 | Golf | [#8](../issues/8), [#27](../issues/27) |
 | Innsmouth no Yakata | Perfect |
@@ -21,7 +21,7 @@
 | Virtual Bowling | Samples are slow |
 | Virtual Boy Wario Land | Perfect |
 | Virtual Fishing | Perfect |
-| Virtual Lab | [#35](../issues/35) |
+| Virtual Lab | Perfect |
 | Virtual League Baseball | Perfect |
 | Waterworld | Occasional graphical glitches |
 
@@ -32,5 +32,13 @@ Note that this list is very incomplete.
 | Hyper Fighting | Perfect |
 | Elevated Speed | Frameskips a lot |
 
+Thee_Stranger on gbatemp has put together [a more extensice compatibility list](https://gbatemp.net/threads/red-viper-virtual-boy-emulator.649360/post-10388083), focused on N3DS.
+
+
 ## Nightly version
-This section will be populated when compatibility improvements are added.
+The nightly version can be obtained from [GitHub Actions](https://github.com/skyfloogle/red-viper/actions).
+
+### Homebrew
+| Game | Notes |
+| --- | --- |
+| Elevated Speed | Frameskips in 3D |
