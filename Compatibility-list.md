@@ -9,7 +9,7 @@
 | Jack Bros. | Stage transition may be too fast |
 | Mario Clash | Frameskips during part of intro cutscene |
 | Mario's Tennis | Perfect |
-| Nester's Funky Bowling | Samples sometimes slow on O3DS |
+| Nester's Funky Bowling | Some cutscenes are slow on O3DS |
 | Panic Bomber | Perfect |
 | Red Alarm | Wireframe may cover UI |
 | SD Gundam Dimension War | Perfect |
@@ -31,6 +31,10 @@ Note that this list is very incomplete.
 | --- | --- |
 | Hyper Fighting | Perfect |
 | Elevated Speed | Frameskips a lot |
+| Formula V | No collision, #57 |
+| Red Square | Doesn't boot |
+| Mario Kart Virtual Cup | Crashes when starting a race |
+| Bad Apple | Doesn't boot |
 
 Thee_Stranger on gbatemp has put together [a more extensice compatibility list](https://gbatemp.net/threads/red-viper-virtual-boy-emulator.649360/post-10388083), focused on N3DS.
 
@@ -38,7 +42,16 @@ Thee_Stranger on gbatemp has put together [a more extensice compatibility list](
 ## Nightly version
 The nightly version can be obtained from [GitHub Actions](https://github.com/skyfloogle/red-viper/actions).
 
+### Licensed games
+| Game | Notes |
+| --- | --- |
+| Nester's Funky Bowling | Perfect |
+
 ### Homebrew
 | Game | Notes |
 | --- | --- |
-| Elevated Speed | Frameskips in 3D |
+| Elevated Speed | Frameskips in 3D on O3DS |
+| Formula V | #57 |
+| Red Square | Perfect |
+| Mario Kart Virtual Cup | Perfect |
+| Bad Apple | Music is slow |
