@@ -31,7 +31,7 @@ Note that this list is very incomplete.
 | --- | --- |
 | Hyper Fighting | Perfect |
 | Elevated Speed | Frameskips a lot |
-| Formula V | No collision, #57 |
+| Formula V | A bit slow on O3DS, no collision, #57 |
 | Red Square | Doesn't boot |
 | Mario Kart Virtual Cup | Crashes when starting a race |
 | Bad Apple | Doesn't boot |
@@ -51,7 +51,7 @@ The nightly version can be obtained from [GitHub Actions](https://github.com/sky
 | Game | Notes |
 | --- | --- |
 | Elevated Speed | Frameskips in 3D on O3DS |
-| Formula V | #57 |
+| Formula V | A bit slow on O3DS, #57 |
 | Red Square | Perfect |
 | Mario Kart Virtual Cup | Perfect |
 | Bad Apple | Music is slow |
