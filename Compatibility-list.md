@@ -50,7 +50,7 @@ The nightly version can be obtained from [GitHub Actions](https://github.com/sky
 ### Homebrew
 | Game | Notes |
 | --- | --- |
-| Elevated Speed | Frameskips in 3D on O3DS |
+| Elevated Speed | Perfect |
 | Formula V | A bit slow on O3DS, #57 |
 | Red Square | Perfect |
 | Mario Kart Virtual Cup | Perfect |
