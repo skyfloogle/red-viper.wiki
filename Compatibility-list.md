@@ -55,3 +55,4 @@ The nightly version can be obtained from [GitHub Actions](https://github.com/sky
 | Red Square | Perfect |
 | Mario Kart Virtual Cup | Perfect |
 | Bad Apple | Music is slow |
+| Daumen Kinosaurier | Slow on O3DS, would require a patch |
