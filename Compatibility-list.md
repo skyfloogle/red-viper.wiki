@@ -2,11 +2,11 @@
 ### Licensed games
 | Game | Notes |
 | --- | --- |
-| 3D Tetris | Wireframe may cover UI |
+| 3D Tetris | Wireframe may cover UI, audio stutters a bit on O3DS |
 | Galactic Pinball | Samples are slow |
-| Golf | [#8](../issues/8), [#27](../issues/27) |
+| Golf | Cursor moves too fast |
 | Innsmouth no Yakata | Perfect |
-| Jack Bros. | Stage transition may be too fast |
+| Jack Bros. | Stage transition pauses in the wrong place (needs flip at frame start) |
 | Mario Clash | Frameskips during part of intro cutscene |
 | Mario's Tennis | Perfect |
 | Nester's Funky Bowling | Perfect |
@@ -23,15 +23,15 @@
 | Virtual Fishing | Perfect |
 | Virtual Lab | Perfect |
 | Virtual League Baseball | Perfect |
-| Waterworld | Occasional graphical glitches |
+| Waterworld | Occasional graphical glitches, audio stutters a bit on O3DS, lag not accurately emulated |
 
 ### Homebrew
 Note that this list is very incomplete.
 | Game | Notes |
 | --- | --- |
 | Hyper Fighting | Perfect |
-| Elevated Speed | Perfect |
-| Formula V | A bit slow on O3DS, #57 |
+| Elevated Speed | Occasional audio stutters in 3D mode on O3DS |
+| Formula V | A bit slow on O3DS, screen in top left doesn't work (post-processing) |
 | Red Square | Perfect |
 | Mario Kart Virtual Cup | Perfect |
 | Bad Apple | Music is slow |
