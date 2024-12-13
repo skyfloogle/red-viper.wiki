@@ -2,7 +2,7 @@
 ### Licensed games
 | Game | Notes |
 | --- | --- |
-| 3D Tetris | Wireframe may cover UI, audio stutters a bit on O3DS |
+| 3D Tetris | Audio stutters a bit on O3DS |
 | Galactic Pinball | Samples are slow |
 | Golf | Cursor moves too fast |
 | Innsmouth no Yakata | Perfect |
@@ -11,7 +11,7 @@
 | Mario's Tennis | Perfect |
 | Nester's Funky Bowling | Perfect |
 | Panic Bomber | Perfect |
-| Red Alarm | Wireframe may cover UI |
+| Red Alarm | Perfect |
 | SD Gundam Dimension War | Perfect |
 | Space Invaders Virtual Collection | Intro FMV is slow on O3DS, perfect on N3DS |
 | Space Squash | Perfect |
