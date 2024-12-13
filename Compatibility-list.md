@@ -11,7 +11,7 @@
 | Mario's Tennis | Perfect |
 | Nester's Funky Bowling | Perfect |
 | Panic Bomber | Perfect |
-| Red Alarm | Perfect |
+| Red Alarm | Graphical oddities when tiles and vectors overlap are not emulated |
 | SD Gundam Dimension War | Perfect |
 | Space Invaders Virtual Collection | Intro FMV is slow on O3DS, perfect on N3DS |
 | Space Squash | Perfect |
