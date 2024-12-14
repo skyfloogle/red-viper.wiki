@@ -23,7 +23,7 @@
 | Virtual Fishing | Perfect |
 | Virtual Lab | Perfect |
 | Virtual League Baseball | Perfect |
-| Waterworld | Intro chime is too fast, occasional graphical glitches, audio stutters a bit on O3DS, lag not accurately emulated |
+| Waterworld | Intro chime and fade-ins/fade-outs are too fast, occasional graphical glitches, audio stutters a bit on O3DS, lag not accurately emulated |
 
 ### Homebrew
 Note that this list is very incomplete.
