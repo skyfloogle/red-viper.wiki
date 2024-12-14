@@ -6,7 +6,7 @@
 | Galactic Pinball | Samples are slow |
 | Golf | Cursor moves too fast |
 | Innsmouth no Yakata | Perfect |
-| Jack Bros. | Stage transition pauses in the wrong place (needs flip at frame start) |
+| Jack Bros. | Intro chime is too fast, stage transition pauses in the wrong place (needs flip at frame start) |
 | Mario Clash | Frameskips during part of intro cutscene |
 | Mario's Tennis | Perfect |
 | Nester's Funky Bowling | Perfect |
@@ -23,7 +23,7 @@
 | Virtual Fishing | Perfect |
 | Virtual Lab | Perfect |
 | Virtual League Baseball | Perfect |
-| Waterworld | Occasional graphical glitches, audio stutters a bit on O3DS, lag not accurately emulated |
+| Waterworld | Intro chime is too fast, occasional graphical glitches, audio stutters a bit on O3DS, lag not accurately emulated |
 
 ### Homebrew
 Note that this list is very incomplete.
