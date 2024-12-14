@@ -30,7 +30,7 @@ Note that this list is very incomplete.
 | Game | Notes |
 | --- | --- |
 | Hyper Fighting | Perfect |
-| Elevated Speed | Occasional audio stutters in 3D mode on O3DS |
+| Elevated Speed | Frameskips a bit on O3DS |
 | Formula V | A bit slow on O3DS, screen in top left doesn't work (post-processing) |
 | Red Square | Perfect |
 | Mario Kart Virtual Cup | Perfect |
