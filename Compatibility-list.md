@@ -4,14 +4,14 @@
 | --- | --- |
 | 3D Tetris | Audio stutters a bit on O3DS |
 | Galactic Pinball | Samples are slow |
-| Golf | Cursor moves too fast |
+| Golf | Cursor moves too fast, slight stutter during some screen changes |
 | Innsmouth no Yakata | Perfect |
-| Jack Bros. | Intro chime is too fast, stage transition pauses in the wrong place (needs flip at frame start) |
+| Jack Bros. | Stage transition pauses in the wrong place (needs flip at frame start) |
 | Mario Clash | Frameskips during part of intro cutscene |
 | Mario's Tennis | Perfect |
 | Nester's Funky Bowling | Perfect |
 | Panic Bomber | Perfect |
-| Red Alarm | Graphical oddities when tiles and vectors overlap are not emulated |
+| Red Alarm | Small graphical differences when tiles and vectors overlap are not emulated |
 | SD Gundam Dimension War | Perfect |
 | Space Invaders Virtual Collection | Intro FMV is slow on O3DS, perfect on N3DS |
 | Space Squash | Perfect |
@@ -41,5 +41,16 @@ Note that this list is very incomplete.
 
 ## Nightly version
 The nightly version can be obtained from [GitHub Actions](https://github.com/skyfloogle/red-viper/actions).
+
+| Game | Notes |
+| --- | --- |
+| 3D Tetris | Perfect |
+| Bad Apple | Perfect |
+| Galactic Pinball | Perfect |
+| Golf | Slight stutter during some screen changes |
+| Space Invaders Virtual Collection | Intro FMV is slow on O3DS, perfect on N3DS |
+| Teleroboxer | Perfect |
+| Virtual Bowling | Perfect |
+| Waterworld | Perfect |
 
 This section will be updated when compatibility updates happen.
