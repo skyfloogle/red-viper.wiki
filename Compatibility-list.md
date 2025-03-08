@@ -8,7 +8,7 @@
 | Innsmouth no Yakata | Perfect |
 | Jack Bros. | Stage transition pauses in the wrong place (needs flip at frame start) |
 | Mario Clash | Frameskips during part of intro cutscene |
-| Mario's Tennis | Perfect |
+| Mario's Tennis | Characters occasionally flash in doubles |
 | Nester's Funky Bowling | Perfect |
 | Panic Bomber | Perfect |
 | Red Alarm | Small graphical differences when tiles and vectors overlap are not emulated |
