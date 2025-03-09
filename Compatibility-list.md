@@ -36,7 +36,7 @@ Note that this list is very incomplete.
 | --- | --- |
 | Bad Apple | Perfect |
 | Blox | Massive lagspike when pushing blocks |
-| Blox 2 | Intro jingle cuts off, missing wave effect on menus |
+| Blox 2 | Missing wave effect on menus |
 | Daumen Kinosaurier | Slow on O3DS, would require a patch |
 | Elevated Speed | Frameskips a bit on O3DS |
 | Hyper Fighting | Some instruments sound different |
