@@ -44,7 +44,7 @@ Note that this list is very incomplete.
 | Mario Kart Virtual Cup | Perfect |
 | Platformer Demo | Some post-processing effects missing |
 | Red Square | Perfect |
-| VirtualBeat | Plays too fast |
+| VirtualBeat | Perfect |
 
 
 ## Nightly version
