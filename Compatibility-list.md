@@ -51,6 +51,8 @@ Note that this list is very incomplete.
 The nightly version can be obtained from [GitHub Actions](https://github.com/skyfloogle/red-viper/actions).
 
 | Game | Notes |
-| --- | --- |
+| Bound High | Perfect |
+| Jack Bros. | Perfect |
+| Space Invaders Virtual Collection | Perfect |
 
 This section will be updated when compatibility updates happen.
