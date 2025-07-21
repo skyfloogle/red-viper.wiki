@@ -13,7 +13,7 @@
 | Panic Bomber | Perfect |
 | Red Alarm | Small graphical differences when tiles and vectors overlap are not emulated |
 | SD Gundam Dimension War | Perfect |
-| Space Invaders Virtual Collection | Intro FMV is slow on O3DS, perfect on N3DS |
+| Space Invaders Virtual Collection | Perfect |
 | Space Squash | Perfect |
 | Teleroboxer | Perfect |
 | V-Tetris | Perfect |
@@ -28,7 +28,7 @@
 ### Prototypes
 | Game | Notes |
 | --- | --- |
-| Bound High | 1-frame tile flash on world start |
+| Bound High | Perfect |
 
 ### Homebrew
 Note that this list is very incomplete.
@@ -51,8 +51,5 @@ Note that this list is very incomplete.
 The nightly version can be obtained from [GitHub Actions](https://github.com/skyfloogle/red-viper/actions).
 
 | Game | Notes |
-| Bound High | Perfect |
-| Jack Bros. | Perfect |
-| Space Invaders Virtual Collection | Perfect |
 
 This section will be updated when compatibility updates happen.
